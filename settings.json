@@ -1,0 +1,10 @@
+{
+  "id": 2955,
+  "settings": {
+    "autoGrammar": true,
+    "minChars": 3,
+    "translateMode": "auto",
+    "autoLang": "en",
+    "customPrompt": "add emojis"
+  }
+}
